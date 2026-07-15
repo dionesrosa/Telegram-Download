@@ -1,0 +1,33 @@
+{
+  "name": "Telegram Download",
+  "entry": "src/index.js",
+  "output": "dist/Telegram-Download.user.js",
+  "namespace": "https://github.com/dionesrosa",
+  "copyright": "",
+  "version": "0.0.6",
+  "description": "Contorne as restrições do Telegram para salvar conteúdo de mídia e texto; baixe em lote mídias de mensagens selecionadas.",
+  "author": "Diones Souza",
+  "license": "MIT",
+  "icon": "data:image/png;base64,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",
+  "icon64": "",
+  "homepageURL": "https://github.com/dionesrosa/Telegram-Download",
+  "supportURL": "https://github.com/dionesrosa/Telegram-Download/issues",
+  "updateURL": "https://raw.githubusercontent.com/dionesrosa/Telegram-Download/main/dist/Telegram-Download.user.js",
+  "downloadURL": "https://raw.githubusercontent.com/dionesrosa/Telegram-Download/main/dist/Telegram-Download.user.js",
+  "match": [
+    "*://web.telegram.org/*"
+  ],
+  "include": [],
+  "exclude": [],
+  "require": [],
+  "grant": [
+    "unsafeWindow",
+    "GM_addStyle"
+  ],
+  "connect": [],
+  "tag": [],
+  "run_at": "document-idle",
+  "run_in": "",
+  "sandbox": "",
+  "noframes": false
+}
